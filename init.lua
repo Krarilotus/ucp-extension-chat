@@ -157,6 +157,8 @@ local onChatWrapper2 = function(registers)
 
   if shouldSwallow then
     core.writeInteger(registers.ESP, 0) -- zap out the queueCommand to point to the useless 0'th command
+  else
+    closeModalDialog() -- no handler: the message is sent as chat and the chat modal closes as in the game
   end
 
   return registers
