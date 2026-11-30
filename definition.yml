@@ -6,3 +6,5 @@ dependencies:
   protocol: "^1.0.0"
 meta:
   version: 1.0.0
+tags:
+- tools
