@@ -1,6 +1,6 @@
 name: chat
 version: 1.0.1
-author: gynt
+author: gynt & Krarilotus
 type: module
 dependencies:
   protocol: "^1.0.0"
